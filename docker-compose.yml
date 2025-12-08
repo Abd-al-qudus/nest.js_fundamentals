@@ -1,0 +1,13 @@
+services:
+  bookmark-db:
+    image: postgres:latest
+    ports:
+      - 5431:5432
+    environment:
+      POSTGRES_DB: bookmark
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 123
+    networks:
+      - freecodecamp
+networks:
+  freecodecamp:
